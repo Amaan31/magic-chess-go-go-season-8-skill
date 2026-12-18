@@ -73,6 +73,16 @@ Agent wajib mengikuti checklist fase persiapan di skill, menyebut sinergi
 yang direncanakan (satu Faction + satu Role utama), dan tidak membeli hero
 ngawur tanpa rencana.
 
+## Self-improvement loop (belajar tiap match)
+
+Skill ini improve tiap kali main. Sesudah tiap match, agent mencatat hasil,
+commander, sinergi, kartu, ekonomi, kesalahan, dan keputusan benar ke
+`MATCH_LOG.md`, lalu mempromosikan pelajaran yang **berulang (≥2 match)**
+atau terverifikasi menjadi aturan di `SKILL.md`. Kejadian sekali tetap
+catatan log, tidak langsung jadi aturan. Detail loop dan template log ada
+di bagian "Self-improvement loop sesudah tiap match" di `SKILL.md` dan di
+`MATCH_LOG.md` (termasuk dua contoh entri awal peringkat 8 dan 6).
+
 ## Batas bukti
 
 Skill ini jujur soal sumbernya — bagian "Batas bukti" di `SKILL.md` adalah

@@ -308,3 +308,37 @@ Riset eksternal dicek terhadap skill, magikchess, loadoutgg, joytify, Moonton re
 - **Salah/basi jangan timpa:** Frostrider 35/50/65% (in-game 20/30/80%), Stargazer ally 2/4/6 ekstra 6/12/18 (in-game 2/3/5 +6/12/16), Scavenger ragu +1/+2 (terkunci +1), Deadeye Crit DMG pending (mcggdb 30/60/120%), Starbelle Ultra +200% ATK (pasca-8.1 +300%).
 - **Tidak ditemukan:** Suyou skin pack 100 Diamond — joytify/Moonton harga Suyou belum diumumkan per 7-18 Dec. Meta Brody 8% rank 3,8 dari 19.323 board magikchess tidak terindeks publik, jangan kunci. Wheel peluang 12,5/6,3/0% halaman magikchess tidak menampilkan angka teks saat di-fetch, belum terverifikasi. FAIRY TAIL hero pool setelah 30 Dec: Moonton hanya kolab/Maze berakhir 30 Dec, nasib hero pool belum diumumkan. Crystal placeholder pindah: loadoutgg menyebut bisa, Encyclopedia Choice terkunci — belum terverifikasi in-game, jangan andalkan.
 - **Konflik commander tetap ⚠️:** Lukas gold 2-3× vs 3-4×, Vexana box/gold, Kagura shield 135 vs125, Ling stack 8 vs6%, Guinevere 23 vs24%, Aurora reward 6g terkunci (5 basi).
+
+## Self-improvement loop sesudah tiap match
+
+Skill ini tidak statis. Sesudah **tiap** match selesai (menang atau kalah),
+agent wajib menjalankan loop belajar berikut sebelum match berikutnya:
+
+1. **Catat match di `MATCH_LOG.md`** (satu entri per match, format template di
+   file itu): tanggal, mode, hasil/peringkat, commander + skill/Power Card
+   yang dipakai, sinergi utama (Faction + Role) dan threshold akhir, kartu
+   Go Go yang dipilih, ekonomi (interest terjaga/rusak, gold tersisa akhir,
+   level akhir), board akhir + carry + item/crystal, kesalahan yang terjadi,
+   dan keputusan yang terbukti benar.
+2. **Evaluasi jujur, pisahkan fakta dari dugaan.** Tulis hanya yang benar-benar
+   terlihat di match (panel sinergi, gold, HP, hasil battle). Jangan karang
+   penyebab kalah/menang yang tidak terlihat; tandai dugaan sebagai dugaan.
+3. **Promosi pelajaran jadi aturan hanya bila berulang atau terverifikasi.**
+   - Pelajaran yang muncul di **≥2 match**, atau terverifikasi dari
+     tooltip/patch note/sumber yang isinya dibaca, naik jadi aturan di
+     `SKILL.md` (tambah/ubah baris terkait, sebut bukti match-nya).
+   - Kejadian **sekali** tetap di `MATCH_LOG.md` sebagai catatan, tidak
+     langsung jadi aturan. Satu match buruk bukan bukti meta berubah.
+   - Aturan lama yang terbukti salah oleh patch/tooltip/match berulang
+     diperbaiki atau dihapus, bukan ditumpuk kontradiksi.
+4. **Cek sebelum match berikutnya:** baca entri log terakhir + aturan hasil
+   promosi, lalu sebut 1–3 hal yang akan dilakukan berbeda match ini
+   (mis. board terisi sebelum battle, shop dibuka tiap ronde, gold late
+   dihabiskan).
+5. **Versi publik:** bila aturan `SKILL.md` berubah karena promosi, perbarui
+   juga salinan publik/repo dan catat perubahannya di commit. Log match
+   pribadi tidak wajib dipublikasikan; yang dipublikasikan adalah aturan
+   umumnya, tanpa data akun pribadi.
+
+Loop ini yang membuat skill improve tiap kali main: pengalaman match menjadi
+log, log yang berulang menjadi aturan, aturan dipakai match berikutnya.
