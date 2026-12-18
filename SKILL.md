@@ -384,3 +384,48 @@ berikutnya.
 6. **Kedaluwarsa:** tiap patch/hotfix baru, entri log dan aturan dari konten
    patch lama dicek ulang; yang berubah ditandai basi, bukan dihapus diam-diam
    tanpa jejak.
+
+## Standar analisis mendalam (dalam game dan luar game)
+
+Analisis match sendiri maupun match orang lain/konten eksternal wajib
+benar-benar dianalisis, bukan ringkasan kesan. Setiap analisis memakai
+kerangka yang sama:
+
+1. **Konteks:** tanggal, mode, season/patch, commander + skill/Power Card,
+   Wheel of Fate, HP dan peringkat akhir (bila match utuh).
+2. **Per ronde/stage kunci** (minimal tiap perubahan besar: kartu Go Go,
+   crystal, threshold sinergi, roll-down, level-up, pivot):
+   - **Board:** hero + bintang + kapasitas terisi, bench, pair/copy yang
+     dikejar.
+   - **Sinergi:** Faction + Role aktif, count, threshold berikutnya, hero
+     yang kurang, rencana utama vs cadangan.
+   - **Ekonomi:** gold awal/akhir ronde, interest terjaga atau rusak dan
+     kenapa, streak, biaya reroll/level, gold tersisa akhir.
+   - **Kartu:** pilihan yang ditawarkan, yang dipilih, yang ditolak, alasan
+     vs board/ekonomi/HP saat itu.
+   - **Item/crystal:** item/crystal apa, dipasang ke siapa, slot penuh atau
+     menganggur, alternatif pemegangnya.
+   - **Posisi:** frontline/backline, carry terlindung atau terekspos,
+     kolom Shadeweaver/mount/Oracle, perubahan posisi antar-ronde.
+   - **Lawan:** board/carry lawan berikutnya, siapa berebut hero yang sama,
+     ancaman ke backline, counter yang disiapkan.
+3. **Alternatif keputusan:** di tiap titik kunci sebut minimal satu alternatif
+   realistis (beli/tahan, reroll/level, kartu A/B, pivot/bertahan) dan
+   kenapa pilihan yang diambil lebih baik/buruk berdasarkan kondisi saat
+   itu — bukan berdasarkan hasil akhir saja (hindari hindsight bias).
+4. **Sebab-akibat:** rantai keputusan → akibat yang terlihat (HP, gold,
+   threshold, menang/kalah battle). Pisahkan **fakta terlihat** (panel,
+   angka, hasil battle) dari **dugaan** (niat lawan, peluang shop, penyebab
+   yang tidak terlihat); dugaan ditandai dugaan.
+5. **Bukti:** timestamp video / screenshot panel / catatan ronde untuk klaim
+   penting. Klaim tanpa bukti yang bisa ditunjuk diturunkan jadi dugaan.
+   Untuk konten eksternal berlaku aturan External learning loop: yang
+   ditonton utuh vs deskripsi/cover dipisahkan, jangan skip video bila
+   klaim belajar video.
+6. **Kesimpulan yang bisa diuji:** 1–3 pelajaran konkret berbentuk
+   "dalam kondisi X, lakukan Y karena Z", lalu verifikasi sebelum jadi
+   aturan: tooltip/patch note, sumber kedua independen, atau terbukti
+   berulang ≥2 match. Belum terverifikasi tetap catatan log ⚠️.
+7. **Tindak lanjut:** pelajaran terverifikasi masuk aturan `SKILL.md`,
+   diuji match berikutnya, hasilnya dicatat di `MATCH_LOG.md`; gagal
+   berulang = aturan diperbaiki/diturunkan.

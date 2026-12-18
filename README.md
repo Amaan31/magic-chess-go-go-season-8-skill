@@ -95,6 +95,17 @@ tanpa skip; cover/judul bukan pelajaran. Pelajaran naik jadi aturan hanya
 setelah verifikasi in-game, sumber kedua, atau terbukti berulang di match
 sendiri.
 
+## Standar analisis mendalam
+
+Analisis dalam game (match sendiri) dan luar game (match orang lain,
+YouTube/TikTok/Instagram/Facebook/dsb.) memakai kerangka yang sama:
+konteks patch/commander, per ronde/stage kunci dibedah board, sinergi,
+ekonomi, kartu, item/crystal, posisi, dan lawan; alternatif keputusan
+dibandingkan tanpa hindsight bias; sebab-akibat dipisahkan fakta terlihat
+vs dugaan; klaim penting wajib bukti timestamp/screenshot; kesimpulan
+berbentuk kondisi → tindakan → alasan dan diverifikasi sebelum jadi
+aturan. Detailnya di bagian "Standar analisis mendalam" di `SKILL.md`.
+
 ## Batas bukti
 
 Skill ini jujur soal sumbernya — bagian "Batas bukti" di `SKILL.md` adalah
