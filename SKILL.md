@@ -96,7 +96,9 @@ description: "Magic Chess: GO GO Season 8/8.1 mastery: gameplay, early-round che
 8. Menjual hero SPECTRE murah sebelum bintang 2.
 9. Kartu ekonomi saat frontline runtuh; kartu reroll pada rencana level.
 10. Crystal di hero se-sinergi / mengharap aktif ronde yang sama.
-11. Mengklaim sudah belajar dari cover/judul video.
+11. Mengklaim sudah belajar dari cover/judul/deskripsi, menskip video, atau
+    menonton hanya awal video lalu menyimpulkan isinya. Belum utuh =
+    **belum dipelajari**.
 
 
 ## Semua sinergi Season 8 (21 + 2 khusus)
@@ -356,15 +358,38 @@ berikutnya.
    season/patch yang dibahas (Season 8/8.1/hotfix — konten season lama
    ditandai basi, tidak dipakai aturan), dan konteksnya (match siapa,
    commander/sinergi apa).
-2. **Jujur soal yang benar-benar ditonton/dibaca.** Pisahkan tegas:
-   - **Ditonton/dibaca utuh:** video ditonton penuh tanpa skip, artikel
-     dibaca isinya. Bila klaim "belajar dari video", video wajib ditonton
-     utuh — jangan skip-skip lalu klaim paham. Bila hanya transkrip/
-     subtitle yang dibaca, tulis begitu.
+2. **Jujur soal yang benar-benar ditonton/dibaca — anti-skip, anti-cover.**
+   Analisis mendalam dilarang menskip video, dilarang membaca hanya
+   judul/cover/deskripsi, dan dilarang menonton hanya awal video lalu
+   menyimpulkan isi keseluruhannya. Pisahkan tegas:
+   - **Ditonton utuh:** video ditonton dari awal sampai akhir **tanpa
+     skip/lompat**, termasuk bagian tengah dan akhir (keputusan late game,
+     hasil akhir, dan konteks pivot biasanya di sana, bukan di awal).
+     Catat durasi total, rentang yang ditonton, dan **timestamp bagian
+     penting** (ronde/stage kunci, pilihan kartu, crystal, roll-down,
+     pivot, team fight penentu) di `LEARNING_LOG.md`.
+   - **Transkrip/frame berkala tanpa lompat:** bila video tidak bisa
+     ditonton langsung, alternatif sah hanya transkrip/subtitle **utuh**
+     yang dibaca seluruhnya, atau frame/screenshot berkala dengan interval
+     tetap **tanpa lompat** dari awal sampai akhir (sebut intervalnya,
+     misalnya tiap 5–10 detik / tiap perubahan ronde). Transkrip/frame
+     sebagian = belum utuh.
+   - **Dibaca utuh (teks):** artikel/patch note/forum dibaca isinya
+     seluruhnya, bukan hanya judul, ringkasan, atau paragraf awal.
+   - **Hanya awal video / sebagian:** tandai **belum dipelajari** untuk
+     bagian yang tidak ditonton. Pelajaran hanya boleh dari rentang yang
+     benar-benar ditonton, disebut rentangnya (mis. 0:00–3:20 dari 18:45),
+     dan tidak boleh diklaim sebagai kesimpulan video/match utuh.
    - **Hanya deskripsi/chapter/komentar:** pelajaran hanya dari bagian itu,
-     ditandai terbatas.
+     ditandai terbatas dan **belum dipelajari** isi videonya.
    - **Hanya judul/cover/thumbnail:** tidak ada pelajaran yang boleh
-     diambil. Cover bukan isi, sama seperti jebakan harga cover.
+     diambil, statusnya **belum dipelajari**. Cover bukan isi, sama seperti
+     jebakan harga cover.
+   - **Tidak bisa utuh** (video terblokir, transkrip tidak tersedia,
+     frame tidak bisa diambil, durasi tidak terjangkau): tulis apa adanya
+     di log, tandai **belum dipelajari**, jangan karang isi tengah/akhir,
+     dan jangan naikkan jadi aturan. Antrekan untuk ditonton utuh nanti
+     atau ganti sumber yang bisa diakses utuh.
 3. **Ekstrak pelajaran konkret**, bukan kesan umum: keputusan apa, di ronde/
    stage apa, dengan board/ekonomi apa, hasilnya apa, dan kenapa berhasil/
    gagal menurut bukti yang terlihat. Tandai affiliate/endorse/hype dan
@@ -417,11 +442,23 @@ kerangka yang sama:
    threshold, menang/kalah battle). Pisahkan **fakta terlihat** (panel,
    angka, hasil battle) dari **dugaan** (niat lawan, peluang shop, penyebab
    yang tidak terlihat); dugaan ditandai dugaan.
-5. **Bukti:** timestamp video / screenshot panel / catatan ronde untuk klaim
-   penting. Klaim tanpa bukti yang bisa ditunjuk diturunkan jadi dugaan.
-   Untuk konten eksternal berlaku aturan External learning loop: yang
-   ditonton utuh vs deskripsi/cover dipisahkan, jangan skip video bila
-   klaim belajar video.
+5. **Bukti dan keutuhan sumber:** timestamp video / screenshot panel /
+   catatan ronde untuk klaim penting. Klaim tanpa bukti yang bisa ditunjuk
+   diturunkan jadi dugaan. Untuk konten eksternal berlaku aturan
+   anti-skip/anti-cover External learning loop secara penuh:
+   - tidak menskip video, tidak membaca hanya judul/cover/deskripsi,
+     tidak menonton hanya awal video;
+   - wajib tonton utuh awal–akhir, atau transkrip utuh, atau
+     frame/screenshot berkala interval tetap tanpa lompat;
+   - catat timestamp tiap bagian penting yang dipakai sebagai bukti
+     (keputusan, board/ekonomi saat itu, hasil battle);
+   - analisis per ronde/stage hanya untuk rentang yang benar-benar
+     ditonton/dibaca; rentang yang terlewat ditulis sebagai celah bukti,
+     bukan diisi tebakan;
+   - bila tidak bisa utuh, sumber ditandai **belum dipelajari** di
+     `LEARNING_LOG.md`, kesimpulannya dibatasi rentang yang terlihat,
+     dan tidak naik jadi aturan sebelum ditonton/dibaca utuh dan
+     terverifikasi.
 6. **Kesimpulan yang bisa diuji:** 1–3 pelajaran konkret berbentuk
    "dalam kondisi X, lakukan Y karena Z", lalu verifikasi sebelum jadi
    aturan: tooltip/patch note, sumber kedua independen, atau terbukti

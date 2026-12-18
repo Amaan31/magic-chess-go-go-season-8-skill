@@ -90,10 +90,14 @@ eksternal: YouTube, TikTok, Instagram, Facebook, Threads, forum, situs
 panduan, patch note, stream/replay. Tiap sumber dicatat di
 `LEARNING_LOG.md`: platform/link, tanggal upload, season/patch, yang
 benar-benar ditonton/dibaca utuh vs hanya deskripsi/cover, pelajaran
-konkret, dan verifikasinya. Klaim belajar dari video wajib menonton utuh
-tanpa skip; cover/judul bukan pelajaran. Pelajaran naik jadi aturan hanya
-setelah verifikasi in-game, sumber kedua, atau terbukti berulang di match
-sendiri.
+konkret, dan verifikasinya. Aturannya anti-skip/anti-cover: tidak menskip
+video, tidak membaca hanya judul/cover/deskripsi, tidak menonton hanya awal
+video. Klaim belajar dari video wajib tonton utuh awal–akhir, atau transkrip
+utuh, atau frame/screenshot berkala interval tetap tanpa lompat, dengan
+timestamp bagian penting dicatat. Bila tidak bisa utuh, sumber ditandai
+**belum dipelajari** dan tidak naik jadi aturan. Pelajaran naik jadi aturan
+hanya setelah verifikasi in-game, sumber kedua, atau terbukti berulang di
+match sendiri.
 
 ## Standar analisis mendalam
 
@@ -104,7 +108,11 @@ ekonomi, kartu, item/crystal, posisi, dan lawan; alternatif keputusan
 dibandingkan tanpa hindsight bias; sebab-akibat dipisahkan fakta terlihat
 vs dugaan; klaim penting wajib bukti timestamp/screenshot; kesimpulan
 berbentuk kondisi → tindakan → alasan dan diverifikasi sebelum jadi
-aturan. Detailnya di bagian "Standar analisis mendalam" di `SKILL.md`.
+aturan. Analisis mendalam mencakup tidak menskip video, tidak membaca hanya
+judul/cover/deskripsi, dan tidak menonton hanya awal video — wajib utuh
+atau transkrip/frame berkala tanpa lompat, timestamp bagian penting
+dicatat, dan yang tidak bisa utuh ditandai belum dipelajari. Detailnya di
+bagian "Standar analisis mendalam" di `SKILL.md`.
 
 ## Batas bukti
 
