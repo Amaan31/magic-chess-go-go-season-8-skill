@@ -342,3 +342,45 @@ agent wajib menjalankan loop belajar berikut sebelum match berikutnya:
 
 Loop ini yang membuat skill improve tiap kali main: pengalaman match menjadi
 log, log yang berulang menjadi aturan, aturan dipakai match berikutnya.
+
+## External learning loop (belajar di luar game)
+
+Pembelajaran tidak hanya dari match sendiri. Agent juga belajar dari match
+orang lain dan konten eksternal: YouTube, TikTok, Instagram, Facebook,
+Threads, forum/komunitas, situs panduan, patch note, dan stream/replay.
+Loop-nya sama: sumber → catatan → verifikasi → aturan → dipakai match
+berikutnya.
+
+1. **Catat tiap sumber di `LEARNING_LOG.md`** (satu entri per sumber):
+   tanggal akses, platform + link/judul persis, kreator, tanggal upload,
+   season/patch yang dibahas (Season 8/8.1/hotfix — konten season lama
+   ditandai basi, tidak dipakai aturan), dan konteksnya (match siapa,
+   commander/sinergi apa).
+2. **Jujur soal yang benar-benar ditonton/dibaca.** Pisahkan tegas:
+   - **Ditonton/dibaca utuh:** video ditonton penuh tanpa skip, artikel
+     dibaca isinya. Bila klaim "belajar dari video", video wajib ditonton
+     utuh — jangan skip-skip lalu klaim paham. Bila hanya transkrip/
+     subtitle yang dibaca, tulis begitu.
+   - **Hanya deskripsi/chapter/komentar:** pelajaran hanya dari bagian itu,
+     ditandai terbatas.
+   - **Hanya judul/cover/thumbnail:** tidak ada pelajaran yang boleh
+     diambil. Cover bukan isi, sama seperti jebakan harga cover.
+3. **Ekstrak pelajaran konkret**, bukan kesan umum: keputusan apa, di ronde/
+   stage apa, dengan board/ekonomi apa, hasilnya apa, dan kenapa berhasil/
+   gagal menurut bukti yang terlihat. Tandai affiliate/endorse/hype dan
+   highlight yang dipilih-pilih (menang terus di video bukan bukti combo
+   selalu menang).
+4. **Verifikasi sebelum jadi aturan.** Pelajaran eksternal naik jadi aturan
+   `SKILL.md` hanya bila salah satu terpenuhi:
+   - cocok dengan tooltip/panel in-game atau patch note resmi;
+   - dikuatkan sumber kedua independen yang isinya juga dibaca;
+   - terbukti berulang di match sendiri (≥2 match, lihat MATCH_LOG).
+   Yang belum terverifikasi tetap di `LEARNING_LOG.md` bertanda ⚠️, tidak
+   menimpa angka in-game yang sudah terkunci.
+5. **Terapkan dan uji:** pelajaran terverifikasi dipakai di match berikutnya,
+   hasilnya dicatat di `MATCH_LOG.md`. Bila gagal berulang, aturan diturunkan
+   kembali jadi catatan atau diperbaiki — bukan dipertahankan karena kreator
+   terkenal.
+6. **Kedaluwarsa:** tiap patch/hotfix baru, entri log dan aturan dari konten
+   patch lama dicek ulang; yang berubah ditandai basi, bukan dihapus diam-diam
+   tanpa jejak.

@@ -83,6 +83,18 @@ catatan log, tidak langsung jadi aturan. Detail loop dan template log ada
 di bagian "Self-improvement loop sesudah tiap match" di `SKILL.md` dan di
 `MATCH_LOG.md` (termasuk dua contoh entri awal peringkat 8 dan 6).
 
+## External learning loop (belajar di luar game)
+
+Selain match sendiri, skill ini belajar dari match orang lain dan konten
+eksternal: YouTube, TikTok, Instagram, Facebook, Threads, forum, situs
+panduan, patch note, stream/replay. Tiap sumber dicatat di
+`LEARNING_LOG.md`: platform/link, tanggal upload, season/patch, yang
+benar-benar ditonton/dibaca utuh vs hanya deskripsi/cover, pelajaran
+konkret, dan verifikasinya. Klaim belajar dari video wajib menonton utuh
+tanpa skip; cover/judul bukan pelajaran. Pelajaran naik jadi aturan hanya
+setelah verifikasi in-game, sumber kedua, atau terbukti berulang di match
+sendiri.
+
 ## Batas bukti
 
 Skill ini jujur soal sumbernya — bagian "Batas bukti" di `SKILL.md` adalah
